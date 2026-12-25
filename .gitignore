@@ -1,0 +1,12 @@
+*
+!*/
+!*.m
+!*.py
+!requirements.txt
+!README.md
+!.gitignore
+!models/lightgbm.json
+**/__pycache__/
+**/.venv/
+**/data/
+**/results/
